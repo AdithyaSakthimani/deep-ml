@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29T06:09:11.037Z",
+  "generated_at": "2026-11-03T16:38:31.776Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -234,6 +234,19 @@
       "last_pushed_at": "2026-10-29T06:09:02.467Z",
       "language": "python",
       "lines": 4
+    },
+    "problem:802": {
+      "kind": "problem",
+      "id": "802",
+      "title": "Stochastic Gradient Descent Step for Linear Regression",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/802",
+      "path": "problems/0802-stochastic-gradient-descent-step-for-linear-regression",
+      "first_solved_at": "2026-11-03T16:38:30.786Z",
+      "last_pushed_at": "2026-11-03T16:38:30.786Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
