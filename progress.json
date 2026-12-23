@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:13:34.116Z",
+  "generated_at": "2026-12-23T15:51:29.827Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -299,6 +299,19 @@
       "last_pushed_at": "2026-12-23T13:13:32.168Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:how-spread-out": {
+      "kind": "intuition",
+      "id": "how-spread-out",
+      "title": "How spread out?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/how-spread-out",
+      "path": "intuition/how-spread-out-how-spread-out",
+      "first_solved_at": "2026-12-23T15:51:27.332Z",
+      "last_pushed_at": "2026-12-23T15:51:27.332Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
