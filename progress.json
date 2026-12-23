@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:01:28.949Z",
+  "generated_at": "2026-12-23T17:05:14.021Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -359,9 +359,9 @@
       "url": "https://www.deep-ml.com/problems/2320",
       "path": "problems/2320-select-rows-and-columns-with-boolean-masks",
       "first_solved_at": "2026-12-23T17:01:26.116Z",
-      "last_pushed_at": "2026-12-23T17:01:26.116Z",
+      "last_pushed_at": "2026-12-23T17:05:11.394Z",
       "language": "python",
-      "lines": 15
+      "lines": 11
     }
   }
 }
