@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:32:16.552Z",
+  "generated_at": "2026-12-24T05:53:13.347Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -375,6 +375,19 @@
       "last_pushed_at": "2026-12-24T05:32:13.185Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:2322": {
+      "kind": "problem",
+      "id": "2322",
+      "title": "Add Columns Computed from Other Columns",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2322",
+      "path": "problems/2322-add-columns-computed-from-other-columns",
+      "first_solved_at": "2026-12-24T05:53:09.720Z",
+      "last_pushed_at": "2026-12-24T05:53:09.720Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
