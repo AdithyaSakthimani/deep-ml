@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:41:52.751Z",
+  "generated_at": "2026-12-24T14:28:41.499Z",
   "items": {
     "problem:1101": {
       "kind": "problem",
@@ -451,6 +451,19 @@
       "path": "math/0034-least-squares-and-the-normal-equations",
       "first_solved_at": "2026-12-24T13:41:48.707Z",
       "last_pushed_at": "2026-12-24T13:41:48.707Z"
+    },
+    "problem:47": {
+      "kind": "problem",
+      "id": "47",
+      "title": "Implement Gradient Descent Variants with MSE Loss",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/47",
+      "path": "problems/0047-implement-gradient-descent-variants-with-mse-loss",
+      "first_solved_at": "2026-12-24T14:28:37.668Z",
+      "last_pushed_at": "2026-12-24T14:28:37.668Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
