@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 25 problems · 0 labs · 1 math · 4 intuition
+**31** solved · 26 problems · 0 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Add a Per-Group Average Column with GroupBy Transform](https://www.deep-ml.com/problems/1136) | easy | 2026-12-24 | [solution](problems/1136-add-a-per-group-average-column-with-groupby-transform) |
 | [Add Columns Computed from Other Columns](https://www.deep-ml.com/problems/2322) | easy | 2026-12-24 | [solution](problems/2322-add-columns-computed-from-other-columns) |
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-10-24 | [solution](problems/1108-average-per-group) |
 | [Calculate Covariance Matrix](https://www.deep-ml.com/problems/10) | easy | 2026-10-29 | [solution](problems/0010-calculate-covariance-matrix) |
