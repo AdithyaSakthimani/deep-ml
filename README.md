@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**36** solved · 27 problems · 0 labs · 2 math · 7 intuition
+**37** solved · 27 problems · 0 labs · 2 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -51,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Colors into numbers](https://www.deep-ml.com/intuition/colors-into-numbers) | easy | 2026-12-28 | [solution](intuition/colors-into-numbers-colors-into-numbers) |
 | [Fair share](https://www.deep-ml.com/intuition/fair-share) | easy | 2026-12-23 | [solution](intuition/fair-share-fair-share) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-23 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-24 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
